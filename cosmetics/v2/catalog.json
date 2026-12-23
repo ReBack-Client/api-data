@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "pack": "reback-starter",
-  "revision": 5,
+  "revision": 6,
   "items": [
     {
       "id": "rb.gyro",
@@ -2119,7 +2119,7 @@
       ],
       "anchor": "upperBack",
       "motion": "guardian",
-      "triangles": 2752,
+      "triangles": 4096,
       "model": "models/guardian.json"
     }
   ],
@@ -2533,8 +2533,8 @@
       "sha256": "a1f24a247c04f5e3c77d8eb4234fa70d05f1ec661eec37065aea946fa3d40459"
     },
     "models/guardian.json": {
-      "bytes": 256115,
-      "sha256": "aa989ba66cbe8d4a0f15a6011bdb6f3aea94cf5aa49fe55b7fa4fe6a7ef87264"
+      "bytes": 387209,
+      "sha256": "d3a1a249750d28c6e0473a4f7c45fa45386ff60416d1d68f1ba28f7be9603b14"
     }
   },
   "categories": {
